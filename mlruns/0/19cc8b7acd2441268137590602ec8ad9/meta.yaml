@@ -1,0 +1,15 @@
+artifact_uri: file:///mnt/d/mlflow-test/mlruns/0/19cc8b7acd2441268137590602ec8ad9/artifacts
+deleted_time: 1762193284929
+end_time: 1762150795195
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: deleted
+run_id: 19cc8b7acd2441268137590602ec8ad9
+run_name: luxuriant-donkey-436
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762150774408
+status: 4
+tags: []
+user_id: hdchange

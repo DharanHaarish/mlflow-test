@@ -1,0 +1,10 @@
+artifact_location: file:///mnt/d/mlflow-test/mlruns/0/models/m-22abb30db5a5499d81fc19badd7615fb/artifacts
+creation_timestamp: 1762157272419
+experiment_id: '0'
+last_updated_timestamp: 1762157297162
+model_id: m-22abb30db5a5499d81fc19badd7615fb
+model_type: null
+name: model
+source_run_id: 2cba86006e8c48aa8b880568465b5bf5
+status: 2
+status_message: null

@@ -1,0 +1,15 @@
+artifact_uri: file:///mnt/d/mlflow-test/mlruns/0/f83f10b2afc24d9bb9c150cf02128bb4/artifacts
+deleted_time: 1762193284932
+end_time: 1762150633405
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: deleted
+run_id: f83f10b2afc24d9bb9c150cf02128bb4
+run_name: gregarious-vole-779
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762150633159
+status: 4
+tags: []
+user_id: hdchange
